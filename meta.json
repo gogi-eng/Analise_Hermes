@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-07-02T06:38:00.593147+00:00",
+  "updated_at": "2026-12-04T10:18:23.579049+00:00",
   "source": "AGENT-WORLD",
-  "host": "snapshots-s-2vcpu-4gb-120gb-intel-fra1",
-  "fingerprint": "6c8deb3e9bd582c2",
+  "host": "vps143771730",
+  "fingerprint": "65342e47da47aa02",
   "lookback_hours": 336.0,
   "repo": "git@github.com:gogi-eng/Analise_Hermes.git",
   "signal_maps_updated_at": "2026-12-04T10:07:35.484766+00:00",

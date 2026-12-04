@@ -1,1096 +1,708 @@
 {
   "hours": 336.0,
-  "tp_winners": 648,
-  "tp_skipped_virtual": 518,
-  "tp_opened_real": 130,
-  "sl_losers": 709,
+  "tp_winners": 342,
+  "tp_skipped_virtual": 322,
+  "tp_opened_real": 20,
+  "sl_losers": 554,
   "outcome_counts": {
-    "profit": 648,
-    "loss": 870,
-    "neutral": 2438
+    "profit": 342,
+    "loss": 595,
+    "neutral": 1583
   },
   "rules": [
     {
-      "rule_id": "local_hour_>=",
-      "field": "local_hour",
+      "rule_id": "confidence_>=",
+      "field": "confidence",
       "operator": ">=",
-      "value": 4,
+      "value": 0.0,
       "support_pct": 100.0,
       "loser_support_pct": 0.0,
-      "description_ru": "У 100% удачных TP local_hour >= 4 (медиана 11.5, у SL 0%)"
-    },
-    {
-      "rule_id": "volatility_is_normal",
-      "field": "volatility",
-      "operator": "==",
-      "value": "normal",
-      "support_pct": 100.0,
-      "loser_support_pct": 0.0,
-      "description_ru": "В 100% удачных TP volatility=normal (у SL 0%)"
-    },
-    {
-      "rule_id": "entry_zone_is_no_zone",
-      "field": "entry_zone",
-      "operator": "==",
-      "value": "no_zone",
-      "support_pct": 100.0,
-      "loser_support_pct": 0.0,
-      "description_ru": "В 100% удачных TP entry_zone=no_zone (у SL 0%)"
-    },
-    {
-      "rule_id": "atr_pct_>=",
-      "field": "atr_pct",
-      "operator": ">=",
-      "value": 0.354,
-      "support_pct": 75.0,
-      "loser_support_pct": 0.0,
-      "description_ru": "У 75% удачных TP atr_pct >= 0.354 (медиана 0.7092, у SL 0%)"
-    },
-    {
-      "rule_id": "adx_>=",
-      "field": "adx",
-      "operator": ">=",
-      "value": 14.6461,
-      "support_pct": 75.0,
-      "loser_support_pct": 0.0,
-      "description_ru": "У 75% удачных TP adx >= 14.6461 (медиана 26.22, у SL 0%)"
-    },
-    {
-      "rule_id": "rsi_>=",
-      "field": "rsi",
-      "operator": ">=",
-      "value": 39.6782,
-      "support_pct": 75.0,
-      "loser_support_pct": 0.0,
-      "description_ru": "У 75% удачных TP rsi >= 39.6782 (медиана 56.4, у SL 0%)"
-    },
-    {
-      "rule_id": "normalized_imbalance_>=",
-      "field": "normalized_imbalance",
-      "operator": ">=",
-      "value": -0.9693,
-      "support_pct": 75.0,
-      "loser_support_pct": 0.0,
-      "description_ru": "У 75% удачных TP normalized_imbalance >= -0.9693 (медиана -0.75, у SL 0%)"
-    },
-    {
-      "rule_id": "spread_pct_>=",
-      "field": "spread_pct",
-      "operator": ">=",
-      "value": 0.0005,
-      "support_pct": 75.0,
-      "loser_support_pct": 0.0,
-      "description_ru": "У 75% удачных TP spread_pct >= 0.0005 (медиана 0.001575, у SL 0%)"
-    },
-    {
-      "rule_id": "soft_score_>=",
-      "field": "soft_score",
-      "operator": ">=",
-      "value": 50.0,
-      "support_pct": 75.0,
-      "loser_support_pct": 0.0,
-      "description_ru": "У 75% удачных TP soft_score >= 50.0 (медиана 90, у SL 0%)"
-    },
-    {
-      "rule_id": "volume_24h_usdt_>=",
-      "field": "volume_24h_usdt",
-      "operator": ">=",
-      "value": 86535686.7375,
-      "support_pct": 75.0,
-      "loser_support_pct": 0.0,
-      "description_ru": "У 75% удачных TP volume_24h_usdt >= 86535686.7375 (медиана 3.617e+08, у SL 0%)"
-    },
-    {
-      "rule_id": "soft_label_is_favorable",
-      "field": "soft_label",
-      "operator": "==",
-      "value": "favorable",
-      "support_pct": 75.0,
-      "loser_support_pct": 0.0,
-      "description_ru": "В 75% удачных TP soft_label=favorable (у SL 0%)"
+      "description_ru": "У 100% удачных TP confidence >= 0.0 (медиана 0, у SL 0%)"
     },
     {
       "rule_id": "regime_is_trend",
       "field": "regime",
       "operator": "==",
       "value": "trend",
-      "support_pct": 62.5,
+      "support_pct": 100.0,
       "loser_support_pct": 0.0,
-      "description_ru": "В 62% удачных TP regime=trend (у SL 0%)"
+      "description_ru": "В 100% удачных TP regime=trend (у SL 0%)"
+    },
+    {
+      "rule_id": "volatility_is_high",
+      "field": "volatility",
+      "operator": "==",
+      "value": "high",
+      "support_pct": 100.0,
+      "loser_support_pct": 0.0,
+      "description_ru": "В 100% удачных TP volatility=high (у SL 0%)"
+    },
+    {
+      "rule_id": "soft_label_is_favorable",
+      "field": "soft_label",
+      "operator": "==",
+      "value": "favorable",
+      "support_pct": 100.0,
+      "loser_support_pct": 0.0,
+      "description_ru": "В 100% удачных TP soft_label=favorable (у SL 0%)"
+    },
+    {
+      "rule_id": "atr_pct_>=",
+      "field": "atr_pct",
+      "operator": ">=",
+      "value": 1.5998,
+      "support_pct": 75.0,
+      "loser_support_pct": 0.0,
+      "description_ru": "У 75% удачных TP atr_pct >= 1.5998 (медиана 1.773, у SL 0%)"
+    },
+    {
+      "rule_id": "adx_>=",
+      "field": "adx",
+      "operator": ">=",
+      "value": 23.2241,
+      "support_pct": 75.0,
+      "loser_support_pct": 0.0,
+      "description_ru": "У 75% удачных TP adx >= 23.2241 (медиана 26.79, у SL 0%)"
+    },
+    {
+      "rule_id": "rsi_>=",
+      "field": "rsi",
+      "operator": ">=",
+      "value": 47.1192,
+      "support_pct": 75.0,
+      "loser_support_pct": 0.0,
+      "description_ru": "У 75% удачных TP rsi >= 47.1192 (медиана 52.39, у SL 0%)"
+    },
+    {
+      "rule_id": "normalized_imbalance_>=",
+      "field": "normalized_imbalance",
+      "operator": ">=",
+      "value": -0.6363,
+      "support_pct": 75.0,
+      "loser_support_pct": 0.0,
+      "description_ru": "У 75% удачных TP normalized_imbalance >= -0.6363 (медиана 0.3321, у SL 0%)"
+    },
+    {
+      "rule_id": "spread_pct_>=",
+      "field": "spread_pct",
+      "operator": ">=",
+      "value": 0.0166,
+      "support_pct": 75.0,
+      "loser_support_pct": 0.0,
+      "description_ru": "У 75% удачных TP spread_pct >= 0.0166 (медиана 0.04877, у SL 0%)"
+    },
+    {
+      "rule_id": "soft_score_>=",
+      "field": "soft_score",
+      "operator": ">=",
+      "value": 80.0,
+      "support_pct": 75.0,
+      "loser_support_pct": 0.0,
+      "description_ru": "У 75% удачных TP soft_score >= 80.0 (медиана 88.75, у SL 0%)"
+    },
+    {
+      "rule_id": "local_hour_>=",
+      "field": "local_hour",
+      "operator": ">=",
+      "value": 1,
+      "support_pct": 75.0,
+      "loser_support_pct": 0.0,
+      "description_ru": "У 75% удачных TP local_hour >= 1 (медиана 8.5, у SL 0%)"
+    },
+    {
+      "rule_id": "volume_24h_usdt_>=",
+      "field": "volume_24h_usdt",
+      "operator": ">=",
+      "value": 12952038.245,
+      "support_pct": 75.0,
+      "loser_support_pct": 0.0,
+      "description_ru": "У 75% удачных TP volume_24h_usdt >= 12952038.245 (медиана 2.06e+07, у SL 0%)"
     }
   ],
   "winner_feature_medians": {
-    "confidence": 0.9106,
-    "atr_pct": 0.7092,
-    "adx": 26.2167,
-    "rsi": 56.3961,
-    "normalized_imbalance": -0.75,
-    "spread_pct": 0.0016,
-    "rr_at_entry": 2.273,
-    "soft_score": 90.0,
-    "local_hour": 11.5,
-    "volume_24h_usdt": 361696344.76
+    "confidence": 0.0,
+    "atr_pct": 1.7734,
+    "adx": 26.7904,
+    "rsi": 52.3926,
+    "normalized_imbalance": 0.3321,
+    "spread_pct": 0.0488,
+    "soft_score": 88.75,
+    "local_hour": 8.5,
+    "volume_24h_usdt": 20596750.05
   },
   "top_skip_reasons_on_tp": {
-    "supervisor": 288,
-    "на бирже уже открыта позиция solusdt — н": 29,
-    "на бирже уже открыта позиция ethusdt — н": 23,
-    "на бирже уже открыта позиция btcusdt — н": 19,
-    "дневной лимит убытка $35.89 (лимит $15).": 14,
-    "лимит сделок на сегодня. сброс через 12ч": 14,
-    "лимит сделок на сегодня. сброс через 4ч ": 12,
-    "entry_guard": 11
+    "supervisor": 147,
+    "entry_guard": 54,
+    "zone_entry": 49,
+    "impulse_retest": 19,
+    "timesfm": 14,
+    "кулдаун после убытка": 13,
+    "zone_corridor": 10,
+    "retest_watch": 7
   },
   "filter_impacts": [
     {
-      "filter_id": "regime_trend",
-      "filter_kind": "soft_rule",
-      "n_profit": 5,
-      "n_loss": 6,
-      "n_neutral": 2,
-      "win_rate_pct": 45.5,
-      "avg_pnl_pct": 1.2653,
-      "baseline_win_rate_pct": 44.7,
-      "lift_pct": 0.8
-    },
-    {
-      "filter_id": "adx_strong",
+      "filter_id": "atr_extreme",
       "filter_kind": "soft_rule",
       "n_profit": 4,
-      "n_loss": 5,
+      "n_loss": 3,
+      "n_neutral": 0,
+      "win_rate_pct": 57.1,
+      "avg_pnl_pct": -732.1086,
+      "baseline_win_rate_pct": 32.8,
+      "lift_pct": 24.4
+    },
+    {
+      "filter_id": "htf_aligned",
+      "filter_kind": "soft_rule",
+      "n_profit": 4,
+      "n_loss": 4,
       "n_neutral": 1,
-      "win_rate_pct": 44.4,
-      "avg_pnl_pct": 1.6677,
-      "baseline_win_rate_pct": 44.7,
-      "lift_pct": -0.2
+      "win_rate_pct": 50.0,
+      "avg_pnl_pct": -674.9619,
+      "baseline_win_rate_pct": 32.8,
+      "lift_pct": 17.2
     },
     {
-      "filter_id": "atr_sweet",
+      "filter_id": "regime_trend",
       "filter_kind": "soft_rule",
-      "n_profit": 8,
-      "n_loss": 12,
-      "n_neutral": 5,
+      "n_profit": 4,
+      "n_loss": 6,
+      "n_neutral": 1,
       "win_rate_pct": 40.0,
-      "avg_pnl_pct": -9.8579,
-      "baseline_win_rate_pct": 44.7,
-      "lift_pct": -4.7
+      "avg_pnl_pct": -553.3728,
+      "baseline_win_rate_pct": 32.8,
+      "lift_pct": 7.2
     },
     {
-      "filter_id": "volume_2x",
+      "filter_id": "spread_wide",
       "filter_kind": "soft_rule",
-      "n_profit": 8,
-      "n_loss": 12,
-      "n_neutral": 5,
+      "n_profit": 4,
+      "n_loss": 6,
+      "n_neutral": 1,
       "win_rate_pct": 40.0,
-      "avg_pnl_pct": -9.8579,
-      "baseline_win_rate_pct": 44.7,
-      "lift_pct": -4.7
+      "avg_pnl_pct": -553.3703,
+      "baseline_win_rate_pct": 32.8,
+      "lift_pct": 7.2
     },
     {
       "filter_id": "adx_ok",
       "filter_kind": "soft_rule",
-      "n_profit": 6,
-      "n_loss": 11,
-      "n_neutral": 5,
-      "win_rate_pct": 35.3,
-      "avg_pnl_pct": 0.5225,
-      "baseline_win_rate_pct": 44.7,
-      "lift_pct": -9.4
+      "n_profit": 4,
+      "n_loss": 7,
+      "n_neutral": 2,
+      "win_rate_pct": 36.4,
+      "avg_pnl_pct": -468.2431,
+      "baseline_win_rate_pct": 32.8,
+      "lift_pct": 3.6
     },
     {
-      "filter_id": "regime_chop",
+      "filter_id": "adx_strong",
       "filter_kind": "soft_rule",
       "n_profit": 3,
       "n_loss": 6,
-      "n_neutral": 3,
+      "n_neutral": 0,
       "win_rate_pct": 33.3,
-      "avg_pnl_pct": -21.9081,
-      "baseline_win_rate_pct": 44.7,
-      "lift_pct": -11.3
+      "avg_pnl_pct": -725.3368,
+      "baseline_win_rate_pct": 32.8,
+      "lift_pct": 0.5
     },
     {
-      "filter_id": "spread_wide",
+      "filter_id": "hour_green",
       "filter_kind": "soft_rule",
       "n_profit": 2,
       "n_loss": 5,
       "n_neutral": 1,
       "win_rate_pct": 28.6,
-      "avg_pnl_pct": -31.9014,
-      "baseline_win_rate_pct": 44.7,
-      "lift_pct": -16.1
+      "avg_pnl_pct": -80.414,
+      "baseline_win_rate_pct": 32.8,
+      "lift_pct": -4.2
+    },
+    {
+      "filter_id": "volume_2x",
+      "filter_kind": "soft_rule",
+      "n_profit": 2,
+      "n_loss": 5,
+      "n_neutral": 2,
+      "win_rate_pct": 28.6,
+      "avg_pnl_pct": 47.8553,
+      "baseline_win_rate_pct": 32.8,
+      "lift_pct": -4.2
+    },
+    {
+      "filter_id": "htf_misaligned",
+      "filter_kind": "soft_rule",
+      "n_profit": 0,
+      "n_loss": 4,
+      "n_neutral": 0,
+      "win_rate_pct": 0.0,
+      "avg_pnl_pct": -3.1288,
+      "baseline_win_rate_pct": 32.8,
+      "lift_pct": -32.8
+    },
+    {
+      "filter_id": "atr_sweet",
+      "filter_kind": "soft_rule",
+      "n_profit": 0,
+      "n_loss": 5,
+      "n_neutral": 2,
+      "win_rate_pct": 0.0,
+      "avg_pnl_pct": -137.4858,
+      "baseline_win_rate_pct": 32.8,
+      "lift_pct": -32.8
     },
     {
       "filter_id": "imb_strong",
       "filter_kind": "soft_rule",
-      "n_profit": 1,
+      "n_profit": 0,
       "n_loss": 3,
-      "n_neutral": 0,
-      "win_rate_pct": 25.0,
-      "avg_pnl_pct": 1.0131,
-      "baseline_win_rate_pct": 44.7,
-      "lift_pct": -19.7
-    },
-    {
-      "filter_id": "rsi_low",
-      "filter_kind": "indicator",
-      "n_profit": 2,
-      "n_loss": 7,
-      "n_neutral": 3,
-      "win_rate_pct": 22.2,
-      "avg_pnl_pct": -22.2945,
-      "baseline_win_rate_pct": 44.7,
-      "lift_pct": -22.5
+      "n_neutral": 1,
+      "win_rate_pct": 0.0,
+      "avg_pnl_pct": -3.0368,
+      "baseline_win_rate_pct": 32.8,
+      "lift_pct": -32.8
     },
     {
       "filter_id": "atr_pct_low",
       "filter_kind": "indicator",
-      "n_profit": 2,
-      "n_loss": 6,
-      "n_neutral": 4,
-      "win_rate_pct": 25.0,
-      "avg_pnl_pct": -0.1005,
-      "baseline_win_rate_pct": 44.7,
-      "lift_pct": -19.7
-    },
-    {
-      "filter_id": "volume_24h_usdt_high",
-      "filter_kind": "indicator",
-      "n_profit": 2,
-      "n_loss": 6,
-      "n_neutral": 5,
-      "win_rate_pct": 25.0,
-      "avg_pnl_pct": -0.0148,
-      "baseline_win_rate_pct": 44.7,
-      "lift_pct": -19.7
-    },
-    {
-      "filter_id": "normalized_imbalance_high",
-      "filter_kind": "indicator",
-      "n_profit": 3,
-      "n_loss": 7,
-      "n_neutral": 3,
-      "win_rate_pct": 30.0,
-      "avg_pnl_pct": -0.3484,
-      "baseline_win_rate_pct": 44.7,
-      "lift_pct": -14.7
-    },
-    {
-      "filter_id": "adx_low",
-      "filter_kind": "indicator",
-      "n_profit": 3,
-      "n_loss": 6,
-      "n_neutral": 3,
-      "win_rate_pct": 33.3,
-      "avg_pnl_pct": -21.9081,
-      "baseline_win_rate_pct": 44.7,
-      "lift_pct": -11.3
+      "n_profit": 0,
+      "n_loss": 5,
+      "n_neutral": 2,
+      "win_rate_pct": 0.0,
+      "avg_pnl_pct": -137.4858,
+      "baseline_win_rate_pct": 32.8,
+      "lift_pct": -32.8
     },
     {
       "filter_id": "soft_score_low",
       "filter_kind": "indicator",
-      "n_profit": 3,
-      "n_loss": 6,
-      "n_neutral": 3,
-      "win_rate_pct": 33.3,
-      "avg_pnl_pct": -21.9081,
-      "baseline_win_rate_pct": 44.7,
-      "lift_pct": -11.3
-    },
-    {
-      "filter_id": "rsi_high",
-      "filter_kind": "indicator",
-      "n_profit": 6,
+      "n_profit": 0,
       "n_loss": 5,
-      "n_neutral": 2,
-      "win_rate_pct": 54.5,
-      "avg_pnl_pct": 1.622,
-      "baseline_win_rate_pct": 44.7,
-      "lift_pct": 9.9
-    },
-    {
-      "filter_id": "spread_pct_low",
-      "filter_kind": "indicator",
-      "n_profit": 3,
-      "n_loss": 5,
-      "n_neutral": 4,
-      "win_rate_pct": 37.5,
-      "avg_pnl_pct": -0.0009,
-      "baseline_win_rate_pct": 44.7,
-      "lift_pct": -7.2
-    },
-    {
-      "filter_id": "local_hour_high",
-      "filter_kind": "indicator",
-      "n_profit": 5,
-      "n_loss": 8,
       "n_neutral": 1,
-      "win_rate_pct": 38.5,
-      "avg_pnl_pct": -17.0966,
-      "baseline_win_rate_pct": 44.7,
-      "lift_pct": -6.2
+      "win_rate_pct": 0.0,
+      "avg_pnl_pct": -162.3913,
+      "baseline_win_rate_pct": 32.8,
+      "lift_pct": -32.8
     },
     {
       "filter_id": "atr_pct_high",
       "filter_kind": "indicator",
-      "n_profit": 6,
-      "n_loss": 6,
-      "n_neutral": 1,
-      "win_rate_pct": 50.0,
-      "avg_pnl_pct": -18.8648,
-      "baseline_win_rate_pct": 44.7,
-      "lift_pct": 5.3
-    },
-    {
-      "filter_id": "normalized_imbalance_low",
-      "filter_kind": "indicator",
-      "n_profit": 5,
-      "n_loss": 5,
-      "n_neutral": 2,
-      "win_rate_pct": 50.0,
-      "avg_pnl_pct": -20.1599,
-      "baseline_win_rate_pct": 44.7,
-      "lift_pct": 5.3
-    },
-    {
-      "filter_id": "volume_24h_usdt_low",
-      "filter_kind": "indicator",
-      "n_profit": 6,
-      "n_loss": 6,
+      "n_profit": 4,
+      "n_loss": 3,
       "n_neutral": 0,
-      "win_rate_pct": 50.0,
-      "avg_pnl_pct": -20.5213,
-      "baseline_win_rate_pct": 44.7,
-      "lift_pct": 5.3
+      "win_rate_pct": 57.1,
+      "avg_pnl_pct": -732.1086,
+      "baseline_win_rate_pct": 32.8,
+      "lift_pct": 24.4
     },
     {
-      "filter_id": "spread_pct_high",
+      "filter_id": "soft_score_high",
       "filter_kind": "indicator",
-      "n_profit": 5,
-      "n_loss": 7,
+      "n_profit": 4,
+      "n_loss": 3,
       "n_neutral": 1,
-      "win_rate_pct": 41.7,
-      "avg_pnl_pct": -18.9567,
-      "baseline_win_rate_pct": 44.7,
-      "lift_pct": -3.0
+      "win_rate_pct": 57.1,
+      "avg_pnl_pct": -639.1016,
+      "baseline_win_rate_pct": 32.8,
+      "lift_pct": 24.4
     },
     {
       "filter_id": "local_hour_low",
       "filter_kind": "indicator",
       "n_profit": 3,
+      "n_loss": 3,
+      "n_neutral": 1,
+      "win_rate_pct": 50.0,
+      "avg_pnl_pct": -68.8918,
+      "baseline_win_rate_pct": 32.8,
+      "lift_pct": 17.2
+    },
+    {
+      "filter_id": "local_hour_high",
+      "filter_kind": "indicator",
+      "n_profit": 1,
+      "n_loss": 5,
+      "n_neutral": 1,
+      "win_rate_pct": 16.7,
+      "avg_pnl_pct": -800.7026,
+      "baseline_win_rate_pct": 32.8,
+      "lift_pct": -16.1
+    },
+    {
+      "filter_id": "volume_24h_usdt_high",
+      "filter_kind": "indicator",
+      "n_profit": 1,
       "n_loss": 4,
-      "n_neutral": 4,
+      "n_neutral": 2,
+      "win_rate_pct": 20.0,
+      "avg_pnl_pct": 0.2627,
+      "baseline_win_rate_pct": 32.8,
+      "lift_pct": -12.8
+    },
+    {
+      "filter_id": "volume_24h_usdt_low",
+      "filter_kind": "indicator",
+      "n_profit": 3,
+      "n_loss": 4,
+      "n_neutral": 0,
       "win_rate_pct": 42.9,
-      "avg_pnl_pct": -0.645,
-      "baseline_win_rate_pct": 44.7,
-      "lift_pct": -1.8
+      "avg_pnl_pct": -869.8571,
+      "baseline_win_rate_pct": 32.8,
+      "lift_pct": 10.1
+    },
+    {
+      "filter_id": "adx_low",
+      "filter_kind": "indicator",
+      "n_profit": 2,
+      "n_loss": 3,
+      "n_neutral": 2,
+      "win_rate_pct": 40.0,
+      "avg_pnl_pct": -579.2031,
+      "baseline_win_rate_pct": 32.8,
+      "lift_pct": 7.2
+    },
+    {
+      "filter_id": "normalized_imbalance_high",
+      "filter_kind": "indicator",
+      "n_profit": 2,
+      "n_loss": 3,
+      "n_neutral": 2,
+      "win_rate_pct": 40.0,
+      "avg_pnl_pct": -91.8566,
+      "baseline_win_rate_pct": 32.8,
+      "lift_pct": 7.2
     },
     {
       "filter_id": "adx_high",
       "filter_kind": "indicator",
-      "n_profit": 5,
-      "n_loss": 6,
-      "n_neutral": 2,
-      "win_rate_pct": 45.5,
-      "avg_pnl_pct": 1.2653,
-      "baseline_win_rate_pct": 44.7,
-      "lift_pct": 0.8
+      "n_profit": 2,
+      "n_loss": 5,
+      "n_neutral": 0,
+      "win_rate_pct": 28.6,
+      "avg_pnl_pct": -290.3913,
+      "baseline_win_rate_pct": 32.8,
+      "lift_pct": -4.2
     },
     {
-      "filter_id": "soft_score_high",
+      "filter_id": "normalized_imbalance_low",
       "filter_kind": "indicator",
-      "n_profit": 5,
-      "n_loss": 6,
-      "n_neutral": 2,
-      "win_rate_pct": 45.5,
-      "avg_pnl_pct": 1.2653,
-      "baseline_win_rate_pct": 44.7,
-      "lift_pct": 0.8
+      "n_profit": 2,
+      "n_loss": 5,
+      "n_neutral": 0,
+      "win_rate_pct": 28.6,
+      "avg_pnl_pct": -777.7378,
+      "baseline_win_rate_pct": 32.8,
+      "lift_pct": -4.2
+    },
+    {
+      "filter_id": "rsi_high",
+      "filter_kind": "indicator",
+      "n_profit": 2,
+      "n_loss": 4,
+      "n_neutral": 1,
+      "win_rate_pct": 33.3,
+      "avg_pnl_pct": -156.2907,
+      "baseline_win_rate_pct": 32.8,
+      "lift_pct": 0.5
+    },
+    {
+      "filter_id": "rsi_low",
+      "filter_kind": "indicator",
+      "n_profit": 2,
+      "n_loss": 4,
+      "n_neutral": 1,
+      "win_rate_pct": 33.3,
+      "avg_pnl_pct": -713.3037,
+      "baseline_win_rate_pct": 32.8,
+      "lift_pct": 0.5
+    },
+    {
+      "filter_id": "spread_pct_high",
+      "filter_kind": "indicator",
+      "n_profit": 2,
+      "n_loss": 4,
+      "n_neutral": 1,
+      "win_rate_pct": 33.3,
+      "avg_pnl_pct": -873.5229,
+      "baseline_win_rate_pct": 32.8,
+      "lift_pct": 0.5
+    },
+    {
+      "filter_id": "spread_pct_low",
+      "filter_kind": "indicator",
+      "n_profit": 2,
+      "n_loss": 4,
+      "n_neutral": 1,
+      "win_rate_pct": 33.3,
+      "avg_pnl_pct": 3.9285,
+      "baseline_win_rate_pct": 32.8,
+      "lift_pct": 0.5
     }
   ],
   "weight_recommendations": [
     {
-      "filter_id": "skip:на бирже уже открыта позиция zecusdt — н",
-      "action": "consider_remove",
-      "suggested_weight_mult": 0.0,
-      "confidence": "high",
-      "reason_ru": "Фильтр «на бирже уже открыта позиция zecusdt — н» отсек 52 сигналов; 91% дошли бы до TP — возможно слишком жёстко.",
-      "n_samples": 52
-    },
-    {
-      "filter_id": "skip:лимит сделок на сегодня. сброс через 1ч ",
-      "action": "consider_remove",
-      "suggested_weight_mult": 0.0,
-      "confidence": "high",
-      "reason_ru": "Фильтр «лимит сделок на сегодня. сброс через 1ч » отсек 49 сигналов; 79% дошли бы до TP — возможно слишком жёстко.",
-      "n_samples": 49
-    },
-    {
-      "filter_id": "skip:на бирже уже открыта позиция solusdt — н",
-      "action": "consider_remove",
-      "suggested_weight_mult": 0.0,
-      "confidence": "high",
-      "reason_ru": "Фильтр «на бирже уже открыта позиция solusdt — н» отсек 48 сигналов; 85% дошли бы до TP — возможно слишком жёстко.",
-      "n_samples": 48
-    },
-    {
-      "filter_id": "skip:лимит сделок на сегодня. сброс через 4ч ",
-      "action": "consider_remove",
-      "suggested_weight_mult": 0.0,
-      "confidence": "high",
-      "reason_ru": "Фильтр «лимит сделок на сегодня. сброс через 4ч » отсек 40 сигналов; 75% дошли бы до TP — возможно слишком жёстко.",
-      "n_samples": 40
-    },
-    {
-      "filter_id": "skip:лимит сделок на сегодня. сброс через 12ч",
+      "filter_id": "skip:supervisor",
       "action": "consider_remove",
       "suggested_weight_mult": 0.0,
       "confidence": "medium",
-      "reason_ru": "Фильтр «лимит сделок на сегодня. сброс через 12ч» отсек 33 сигналов; 61% дошли бы до TP — возможно слишком жёстко.",
-      "n_samples": 33
+      "reason_ru": "Фильтр «supervisor» отсек 569 сигналов; 61% дошли бы до TP — возможно слишком жёстко.",
+      "n_samples": 569
     },
     {
-      "filter_id": "skip:дневной лимит убытка $35.89 (лимит $15).",
+      "filter_id": "skip:retest_watch",
       "action": "consider_remove",
       "suggested_weight_mult": 0.0,
-      "confidence": "high",
-      "reason_ru": "Фильтр «дневной лимит убытка $35.89 (лимит $15).» отсек 25 сигналов; 100% дошли бы до TP — возможно слишком жёстко.",
-      "n_samples": 25
+      "confidence": "medium",
+      "reason_ru": "Фильтр «retest_watch» отсек 35 сигналов; 58% дошли бы до TP — возможно слишком жёстко.",
+      "n_samples": 35
+    },
+    {
+      "filter_id": "skip:zone_entry",
+      "action": "keep",
+      "suggested_weight_mult": 1.0,
+      "confidence": "medium",
+      "reason_ru": "Фильтр «zone_entry» спасает от SL в 81% случаев — оставить.",
+      "n_samples": 554
+    },
+    {
+      "filter_id": "skip:zone_corridor",
+      "action": "keep",
+      "suggested_weight_mult": 1.0,
+      "confidence": "medium",
+      "reason_ru": "Фильтр «zone_corridor» спасает от SL в 77% случаев — оставить.",
+      "n_samples": 268
+    },
+    {
+      "filter_id": "skip:timesfm",
+      "action": "keep",
+      "suggested_weight_mult": 1.0,
+      "confidence": "medium",
+      "reason_ru": "Фильтр «timesfm» спасает от SL в 80% случаев — оставить.",
+      "n_samples": 205
+    },
+    {
+      "filter_id": "skip:кулдаун после убытка",
+      "action": "keep",
+      "suggested_weight_mult": 1.0,
+      "confidence": "medium",
+      "reason_ru": "Фильтр «кулдаун после убытка» спасает от SL в 75% случаев — оставить.",
+      "n_samples": 193
+    },
+    {
+      "filter_id": "skip:entry_engine",
+      "action": "keep",
+      "suggested_weight_mult": 1.0,
+      "confidence": "medium",
+      "reason_ru": "Фильтр «entry_engine» спасает от SL в 82% случаев — оставить.",
+      "n_samples": 138
     },
     {
       "filter_id": "skip:impulse_retest",
-      "action": "consider_remove",
-      "suggested_weight_mult": 0.0,
-      "confidence": "high",
-      "reason_ru": "Фильтр «impulse_retest» отсек 24 сигналов; 73% дошли бы до TP — возможно слишком жёстко.",
-      "n_samples": 24
+      "action": "keep",
+      "suggested_weight_mult": 1.0,
+      "confidence": "medium",
+      "reason_ru": "Фильтр «impulse_retest» спасает от SL в 57% случаев — оставить.",
+      "n_samples": 88
     },
     {
-      "filter_id": "skip:entry_guard",
-      "action": "consider_remove",
-      "suggested_weight_mult": 0.0,
-      "confidence": "high",
-      "reason_ru": "Фильтр «entry_guard» отсек 21 сигналов; 100% дошли бы до TP — возможно слишком жёстко.",
-      "n_samples": 21
+      "filter_id": "skip:runtime",
+      "action": "keep",
+      "suggested_weight_mult": 1.0,
+      "confidence": "medium",
+      "reason_ru": "Фильтр «runtime» спасает от SL в 89% случаев — оставить.",
+      "n_samples": 53
     },
     {
-      "filter_id": "skip:лимит сделок на сегодня. сброс через 2ч ",
-      "action": "consider_remove",
-      "suggested_weight_mult": 0.0,
-      "confidence": "high",
-      "reason_ru": "Фильтр «лимит сделок на сегодня. сброс через 2ч » отсек 13 сигналов; 100% дошли бы до TP — возможно слишком жёстко.",
-      "n_samples": 13
+      "filter_id": "skip:entry_quality",
+      "action": "keep",
+      "suggested_weight_mult": 1.0,
+      "confidence": "medium",
+      "reason_ru": "Фильтр «entry_quality» спасает от SL в 88% случаев — оставить.",
+      "n_samples": 27
     },
     {
-      "filter_id": "skip:дневной лимит убытка 24.7% (лимит 5%). н",
-      "action": "consider_remove",
-      "suggested_weight_mult": 0.0,
-      "confidence": "high",
-      "reason_ru": "Фильтр «дневной лимит убытка 24.7% (лимит 5%). н» отсек 12 сигналов; 100% дошли бы до TP — возможно слишком жёстко.",
+      "filter_id": "skip:plan",
+      "action": "keep",
+      "suggested_weight_mult": 1.0,
+      "confidence": "medium",
+      "reason_ru": "Фильтр «plan» спасает от SL в 80% случаев — оставить.",
       "n_samples": 12
     },
     {
-      "filter_id": "skip:дневной лимит убытка 36.0% (лимит 5%). н",
-      "action": "consider_remove",
-      "suggested_weight_mult": 0.0,
-      "confidence": "high",
-      "reason_ru": "Фильтр «дневной лимит убытка 36.0% (лимит 5%). н» отсек 12 сигналов; 86% дошли бы до TP — возможно слишком жёстко.",
-      "n_samples": 12
-    },
-    {
-      "filter_id": "skip:дневной лимит убытка 32.4% (лимит 5%). н",
-      "action": "consider_remove",
-      "suggested_weight_mult": 0.0,
-      "confidence": "high",
-      "reason_ru": "Фильтр «дневной лимит убытка 32.4% (лимит 5%). н» отсек 12 сигналов; 71% дошли бы до TP — возможно слишком жёстко.",
-      "n_samples": 12
-    },
-    {
-      "filter_id": "skip:дневной лимит убытка 13.0% (лимит 5%). н",
-      "action": "consider_remove",
-      "suggested_weight_mult": 0.0,
-      "confidence": "high",
-      "reason_ru": "Фильтр «дневной лимит убытка 13.0% (лимит 5%). н» отсек 11 сигналов; 88% дошли бы до TP — возможно слишком жёстко.",
+      "filter_id": "adx_ok",
+      "action": "decrease_weight",
+      "suggested_weight_mult": 1.0,
+      "confidence": "medium",
+      "reason_ru": "Правило «adx_ok»: WR 36% — снизить влияние или отключить.",
       "n_samples": 11
     },
     {
-      "filter_id": "skip:дневной лимит убытка $32.87 (лимит $15).",
-      "action": "consider_remove",
-      "suggested_weight_mult": 0.0,
-      "confidence": "high",
-      "reason_ru": "Фильтр «дневной лимит убытка $32.87 (лимит $15).» отсек 6 сигналов; 100% дошли бы до TP — возможно слишком жёстко.",
-      "n_samples": 6
+      "filter_id": "regime_trend",
+      "action": "decrease_weight",
+      "suggested_weight_mult": 1.0,
+      "confidence": "medium",
+      "reason_ru": "Правило «regime_trend»: WR 40% — снизить влияние или отключить.",
+      "n_samples": 10
     },
     {
-      "filter_id": "skip:дневной лимит убытка 16.3% (лимит 5%). н",
-      "action": "consider_remove",
-      "suggested_weight_mult": 0.0,
-      "confidence": "high",
-      "reason_ru": "Фильтр «дневной лимит убытка 16.3% (лимит 5%). н» отсек 3 сигналов; 100% дошли бы до TP — возможно слишком жёстко.",
-      "n_samples": 3
+      "filter_id": "adx_strong",
+      "action": "decrease_weight",
+      "suggested_weight_mult": 1.0,
+      "confidence": "medium",
+      "reason_ru": "Правило «adx_strong»: WR 33% — снизить влияние или отключить.",
+      "n_samples": 9
+    },
+    {
+      "filter_id": "htf_aligned",
+      "action": "keep",
+      "suggested_weight_mult": 1.0,
+      "confidence": "low",
+      "reason_ru": "Правило «htf_aligned»: недостаточно преимущества для смены веса.",
+      "n_samples": 8
     }
   ],
   "skip_filter_reviews": [
     {
-      "skip_bucket": "дневной лимит убытка $35.89 (лимит $15).",
-      "n_total": 25,
-      "n_virtual_profit": 14,
-      "n_virtual_loss": 0,
-      "n_virtual_neutral": 11,
-      "virtual_tp_rate_pct": 100.0,
+      "skip_bucket": "supervisor",
+      "n_total": 569,
+      "n_virtual_profit": 147,
+      "n_virtual_loss": 95,
+      "n_virtual_neutral": 327,
+      "virtual_tp_rate_pct": 60.7,
       "recommendation": "consider_relax",
-      "reason_ru": "Фильтр «дневной лимит убытка $35.89 (лимит $15).» отсек 25 сигналов; 100% дошли бы до TP — возможно слишком жёстко."
+      "reason_ru": "Фильтр «supervisor» отсек 569 сигналов; 61% дошли бы до TP — возможно слишком жёстко."
+    },
+    {
+      "skip_bucket": "retest_watch",
+      "n_total": 35,
+      "n_virtual_profit": 7,
+      "n_virtual_loss": 5,
+      "n_virtual_neutral": 23,
+      "virtual_tp_rate_pct": 58.3,
+      "recommendation": "consider_relax",
+      "reason_ru": "Фильтр «retest_watch» отсек 35 сигналов; 58% дошли бы до TP — возможно слишком жёстко."
     },
     {
       "skip_bucket": "entry_guard",
-      "n_total": 21,
-      "n_virtual_profit": 11,
-      "n_virtual_loss": 0,
-      "n_virtual_neutral": 10,
-      "virtual_tp_rate_pct": 100.0,
-      "recommendation": "consider_relax",
-      "reason_ru": "Фильтр «entry_guard» отсек 21 сигналов; 100% дошли бы до TP — возможно слишком жёстко."
-    },
-    {
-      "skip_bucket": "лимит сделок на сегодня. сброс через 2ч ",
-      "n_total": 13,
-      "n_virtual_profit": 7,
-      "n_virtual_loss": 0,
-      "n_virtual_neutral": 6,
-      "virtual_tp_rate_pct": 100.0,
-      "recommendation": "consider_relax",
-      "reason_ru": "Фильтр «лимит сделок на сегодня. сброс через 2ч » отсек 13 сигналов; 100% дошли бы до TP — возможно слишком жёстко."
-    },
-    {
-      "skip_bucket": "дневной лимит убытка 24.7% (лимит 5%). н",
-      "n_total": 12,
-      "n_virtual_profit": 10,
-      "n_virtual_loss": 0,
-      "n_virtual_neutral": 2,
-      "virtual_tp_rate_pct": 100.0,
-      "recommendation": "consider_relax",
-      "reason_ru": "Фильтр «дневной лимит убытка 24.7% (лимит 5%). н» отсек 12 сигналов; 100% дошли бы до TP — возможно слишком жёстко."
-    },
-    {
-      "skip_bucket": "дневной лимит убытка $32.87 (лимит $15).",
-      "n_total": 6,
-      "n_virtual_profit": 2,
-      "n_virtual_loss": 0,
-      "n_virtual_neutral": 4,
-      "virtual_tp_rate_pct": 100.0,
-      "recommendation": "consider_relax",
-      "reason_ru": "Фильтр «дневной лимит убытка $32.87 (лимит $15).» отсек 6 сигналов; 100% дошли бы до TP — возможно слишком жёстко."
-    },
-    {
-      "skip_bucket": "дневной лимит убытка 16.3% (лимит 5%). н",
-      "n_total": 3,
-      "n_virtual_profit": 2,
-      "n_virtual_loss": 0,
-      "n_virtual_neutral": 1,
-      "virtual_tp_rate_pct": 100.0,
-      "recommendation": "consider_relax",
-      "reason_ru": "Фильтр «дневной лимит убытка 16.3% (лимит 5%). н» отсек 3 сигналов; 100% дошли бы до TP — возможно слишком жёстко."
-    },
-    {
-      "skip_bucket": "на бирже уже открыта позиция zecusdt — н",
-      "n_total": 52,
-      "n_virtual_profit": 10,
-      "n_virtual_loss": 1,
-      "n_virtual_neutral": 41,
-      "virtual_tp_rate_pct": 90.9,
-      "recommendation": "consider_relax",
-      "reason_ru": "Фильтр «на бирже уже открыта позиция zecusdt — н» отсек 52 сигналов; 91% дошли бы до TP — возможно слишком жёстко."
-    },
-    {
-      "skip_bucket": "дневной лимит убытка 13.0% (лимит 5%). н",
-      "n_total": 11,
-      "n_virtual_profit": 7,
-      "n_virtual_loss": 1,
-      "n_virtual_neutral": 3,
-      "virtual_tp_rate_pct": 87.5,
-      "recommendation": "consider_relax",
-      "reason_ru": "Фильтр «дневной лимит убытка 13.0% (лимит 5%). н» отсек 11 сигналов; 88% дошли бы до TP — возможно слишком жёстко."
-    },
-    {
-      "skip_bucket": "дневной лимит убытка 36.0% (лимит 5%). н",
-      "n_total": 12,
-      "n_virtual_profit": 6,
-      "n_virtual_loss": 1,
-      "n_virtual_neutral": 5,
-      "virtual_tp_rate_pct": 85.7,
-      "recommendation": "consider_relax",
-      "reason_ru": "Фильтр «дневной лимит убытка 36.0% (лимит 5%). н» отсек 12 сигналов; 86% дошли бы до TP — возможно слишком жёстко."
-    },
-    {
-      "skip_bucket": "на бирже уже открыта позиция solusdt — н",
-      "n_total": 48,
-      "n_virtual_profit": 29,
-      "n_virtual_loss": 5,
-      "n_virtual_neutral": 14,
-      "virtual_tp_rate_pct": 85.3,
-      "recommendation": "consider_relax",
-      "reason_ru": "Фильтр «на бирже уже открыта позиция solusdt — н» отсек 48 сигналов; 85% дошли бы до TP — возможно слишком жёстко."
-    },
-    {
-      "skip_bucket": "лимит сделок на сегодня. сброс через 1ч ",
-      "n_total": 49,
-      "n_virtual_profit": 11,
-      "n_virtual_loss": 3,
-      "n_virtual_neutral": 35,
-      "virtual_tp_rate_pct": 78.6,
-      "recommendation": "consider_relax",
-      "reason_ru": "Фильтр «лимит сделок на сегодня. сброс через 1ч » отсек 49 сигналов; 79% дошли бы до TP — возможно слишком жёстко."
-    },
-    {
-      "skip_bucket": "лимит сделок на сегодня. сброс через 4ч ",
-      "n_total": 40,
-      "n_virtual_profit": 12,
-      "n_virtual_loss": 4,
-      "n_virtual_neutral": 24,
-      "virtual_tp_rate_pct": 75.0,
-      "recommendation": "consider_relax",
-      "reason_ru": "Фильтр «лимит сделок на сегодня. сброс через 4ч » отсек 40 сигналов; 75% дошли бы до TP — возможно слишком жёстко."
+      "n_total": 228,
+      "n_virtual_profit": 54,
+      "n_virtual_loss": 40,
+      "n_virtual_neutral": 134,
+      "virtual_tp_rate_pct": 57.4,
+      "recommendation": "review",
+      "reason_ru": "Смешанный эффект фильтра «entry_guard» — нужно больше данных."
     },
     {
       "skip_bucket": "impulse_retest",
-      "n_total": 24,
-      "n_virtual_profit": 8,
-      "n_virtual_loss": 3,
-      "n_virtual_neutral": 13,
-      "virtual_tp_rate_pct": 72.7,
-      "recommendation": "consider_relax",
-      "reason_ru": "Фильтр «impulse_retest» отсек 24 сигналов; 73% дошли бы до TP — возможно слишком жёстко."
-    },
-    {
-      "skip_bucket": "дневной лимит убытка 32.4% (лимит 5%). н",
-      "n_total": 12,
-      "n_virtual_profit": 5,
-      "n_virtual_loss": 2,
-      "n_virtual_neutral": 5,
-      "virtual_tp_rate_pct": 71.4,
-      "recommendation": "consider_relax",
-      "reason_ru": "Фильтр «дневной лимит убытка 32.4% (лимит 5%). н» отсек 12 сигналов; 71% дошли бы до TP — возможно слишком жёстко."
-    },
-    {
-      "skip_bucket": "на бирже уже открыта позиция magmausdt —",
-      "n_total": 3,
-      "n_virtual_profit": 2,
-      "n_virtual_loss": 1,
-      "n_virtual_neutral": 0,
-      "virtual_tp_rate_pct": 66.7,
-      "recommendation": "consider_relax",
-      "reason_ru": "Фильтр «на бирже уже открыта позиция magmausdt —» отсек 3 сигналов; 67% дошли бы до TP — возможно слишком жёстко."
-    },
-    {
-      "skip_bucket": "лимит сделок на сегодня. сброс через 12ч",
-      "n_total": 33,
-      "n_virtual_profit": 14,
-      "n_virtual_loss": 9,
-      "n_virtual_neutral": 10,
-      "virtual_tp_rate_pct": 60.9,
-      "recommendation": "consider_relax",
-      "reason_ru": "Фильтр «лимит сделок на сегодня. сброс через 12ч» отсек 33 сигналов; 61% дошли бы до TP — возможно слишком жёстко."
-    },
-    {
-      "skip_bucket": "на бирже уже открыта позиция ethusdt — н",
-      "n_total": 129,
-      "n_virtual_profit": 23,
-      "n_virtual_loss": 19,
-      "n_virtual_neutral": 87,
-      "virtual_tp_rate_pct": 54.8,
-      "recommendation": "review",
-      "reason_ru": "Смешанный эффект фильтра «на бирже уже открыта позиция ethusdt — н» — нужно больше данных."
-    },
-    {
-      "skip_bucket": "на бирже уже открыта позиция btcusdt — н",
-      "n_total": 257,
+      "n_total": 88,
       "n_virtual_profit": 19,
-      "n_virtual_loss": 18,
-      "n_virtual_neutral": 220,
-      "virtual_tp_rate_pct": 51.4,
-      "recommendation": "review",
-      "reason_ru": "Смешанный эффект фильтра «на бирже уже открыта позиция btcusdt — н» — нужно больше данных."
-    },
-    {
-      "skip_bucket": "дневной лимит убытка $13.12 (лимит $10).",
-      "n_total": 10,
-      "n_virtual_profit": 1,
-      "n_virtual_loss": 1,
-      "n_virtual_neutral": 8,
-      "virtual_tp_rate_pct": 50.0,
-      "recommendation": "review",
-      "reason_ru": "Смешанный эффект фильтра «дневной лимит убытка $13.12 (лимит $10).» — нужно больше данных."
+      "n_virtual_loss": 25,
+      "n_virtual_neutral": 44,
+      "virtual_tp_rate_pct": 43.2,
+      "recommendation": "keep_strict",
+      "reason_ru": "Фильтр «impulse_retest» спасает от SL в 57% случаев — оставить."
     },
     {
       "skip_bucket": "кулдаун после убытка",
-      "n_total": 26,
-      "n_virtual_profit": 9,
-      "n_virtual_loss": 10,
-      "n_virtual_neutral": 7,
-      "virtual_tp_rate_pct": 47.4,
-      "recommendation": "review",
-      "reason_ru": "Смешанный эффект фильтра «кулдаун после убытка» — нужно больше данных."
+      "n_total": 193,
+      "n_virtual_profit": 13,
+      "n_virtual_loss": 38,
+      "n_virtual_neutral": 142,
+      "virtual_tp_rate_pct": 25.5,
+      "recommendation": "keep_strict",
+      "reason_ru": "Фильтр «кулдаун после убытка» спасает от SL в 75% случаев — оставить."
     },
     {
-      "skip_bucket": "дневной лимит убытка $40.47 (лимит $15).",
-      "n_total": 14,
-      "n_virtual_profit": 2,
-      "n_virtual_loss": 3,
-      "n_virtual_neutral": 9,
-      "virtual_tp_rate_pct": 40.0,
+      "skip_bucket": "zone_corridor",
+      "n_total": 268,
+      "n_virtual_profit": 10,
+      "n_virtual_loss": 33,
+      "n_virtual_neutral": 225,
+      "virtual_tp_rate_pct": 23.3,
       "recommendation": "keep_strict",
-      "reason_ru": "Фильтр «дневной лимит убытка $40.47 (лимит $15).» спасает от SL в 60% случаев — оставить."
+      "reason_ru": "Фильтр «zone_corridor» спасает от SL в 77% случаев — оставить."
+    },
+    {
+      "skip_bucket": "plan",
+      "n_total": 12,
+      "n_virtual_profit": 1,
+      "n_virtual_loss": 4,
+      "n_virtual_neutral": 7,
+      "virtual_tp_rate_pct": 20.0,
+      "recommendation": "keep_strict",
+      "reason_ru": "Фильтр «plan» спасает от SL в 80% случаев — оставить."
+    },
+    {
+      "skip_bucket": "timesfm",
+      "n_total": 205,
+      "n_virtual_profit": 14,
+      "n_virtual_loss": 57,
+      "n_virtual_neutral": 134,
+      "virtual_tp_rate_pct": 19.7,
+      "recommendation": "keep_strict",
+      "reason_ru": "Фильтр «timesfm» спасает от SL в 80% случаев — оставить."
     },
     {
       "skip_bucket": "zone_entry",
-      "n_total": 23,
+      "n_total": 554,
+      "n_virtual_profit": 49,
+      "n_virtual_loss": 209,
+      "n_virtual_neutral": 296,
+      "virtual_tp_rate_pct": 19.0,
+      "recommendation": "keep_strict",
+      "reason_ru": "Фильтр «zone_entry» спасает от SL в 81% случаев — оставить."
+    },
+    {
+      "skip_bucket": "entry_engine",
+      "n_total": 138,
       "n_virtual_profit": 6,
-      "n_virtual_loss": 10,
-      "n_virtual_neutral": 7,
-      "virtual_tp_rate_pct": 37.5,
-      "recommendation": "keep_strict",
-      "reason_ru": "Фильтр «zone_entry» спасает от SL в 62% случаев — оставить."
-    },
-    {
-      "skip_bucket": "supervisor",
-      "n_total": 1781,
-      "n_virtual_profit": 288,
-      "n_virtual_loss": 491,
-      "n_virtual_neutral": 1002,
-      "virtual_tp_rate_pct": 37.0,
-      "recommendation": "keep_strict",
-      "reason_ru": "Фильтр «supervisor» спасает от SL в 63% случаев — оставить."
-    },
-    {
-      "skip_bucket": "лимит сделок на сегодня. сброс через 3ч ",
-      "n_total": 24,
-      "n_virtual_profit": 4,
-      "n_virtual_loss": 7,
-      "n_virtual_neutral": 13,
-      "virtual_tp_rate_pct": 36.4,
-      "recommendation": "keep_strict",
-      "reason_ru": "Фильтр «лимит сделок на сегодня. сброс через 3ч » спасает от SL в 64% случаев — оставить."
-    },
-    {
-      "skip_bucket": "лимит сделок на сегодня. сброс через 7ч ",
-      "n_total": 40,
-      "n_virtual_profit": 1,
-      "n_virtual_loss": 2,
-      "n_virtual_neutral": 37,
-      "virtual_tp_rate_pct": 33.3,
-      "recommendation": "keep_strict",
-      "reason_ru": "Фильтр «лимит сделок на сегодня. сброс через 7ч » спасает от SL в 67% случаев — оставить."
-    },
-    {
-      "skip_bucket": "дневной лимит убытка 5.1% (лимит 5%). но",
-      "n_total": 18,
-      "n_virtual_profit": 1,
-      "n_virtual_loss": 2,
-      "n_virtual_neutral": 15,
-      "virtual_tp_rate_pct": 33.3,
-      "recommendation": "keep_strict",
-      "reason_ru": "Фильтр «дневной лимит убытка 5.1% (лимит 5%). но» спасает от SL в 67% случаев — оставить."
-    },
-    {
-      "skip_bucket": "дневной лимит убытка 15.5% (лимит 5%). н",
-      "n_total": 17,
-      "n_virtual_profit": 3,
-      "n_virtual_loss": 6,
-      "n_virtual_neutral": 8,
-      "virtual_tp_rate_pct": 33.3,
-      "recommendation": "keep_strict",
-      "reason_ru": "Фильтр «дневной лимит убытка 15.5% (лимит 5%). н» спасает от SL в 67% случаев — оставить."
-    },
-    {
-      "skip_bucket": "на бирже уже открыта позиция beatusdt — ",
-      "n_total": 10,
-      "n_virtual_profit": 1,
-      "n_virtual_loss": 2,
-      "n_virtual_neutral": 7,
-      "virtual_tp_rate_pct": 33.3,
-      "recommendation": "keep_strict",
-      "reason_ru": "Фильтр «на бирже уже открыта позиция beatusdt — » спасает от SL в 67% случаев — оставить."
-    },
-    {
-      "skip_bucket": "на бирже уже открыта позиция spcxusdt — ",
-      "n_total": 32,
-      "n_virtual_profit": 1,
-      "n_virtual_loss": 3,
-      "n_virtual_neutral": 28,
-      "virtual_tp_rate_pct": 25.0,
-      "recommendation": "keep_strict",
-      "reason_ru": "Фильтр «на бирже уже открыта позиция spcxusdt — » спасает от SL в 75% случаев — оставить."
-    },
-    {
-      "skip_bucket": "на бирже уже открыта позиция xauusdt — н",
-      "n_total": 31,
-      "n_virtual_profit": 1,
-      "n_virtual_loss": 3,
-      "n_virtual_neutral": 27,
-      "virtual_tp_rate_pct": 25.0,
-      "recommendation": "keep_strict",
-      "reason_ru": "Фильтр «на бирже уже открыта позиция xauusdt — н» спасает от SL в 75% случаев — оставить."
-    },
-    {
-      "skip_bucket": "лимит сделок на сегодня. сброс через 14ч",
-      "n_total": 25,
-      "n_virtual_profit": 1,
-      "n_virtual_loss": 3,
-      "n_virtual_neutral": 21,
-      "virtual_tp_rate_pct": 25.0,
-      "recommendation": "keep_strict",
-      "reason_ru": "Фильтр «лимит сделок на сегодня. сброс через 14ч» спасает от SL в 75% случаев — оставить."
-    },
-    {
-      "skip_bucket": "дневной лимит убытка 7.9% (лимит 5%). но",
-      "n_total": 40,
-      "n_virtual_profit": 2,
-      "n_virtual_loss": 9,
-      "n_virtual_neutral": 29,
+      "n_virtual_loss": 27,
+      "n_virtual_neutral": 105,
       "virtual_tp_rate_pct": 18.2,
       "recommendation": "keep_strict",
-      "reason_ru": "Фильтр «дневной лимит убытка 7.9% (лимит 5%). но» спасает от SL в 82% случаев — оставить."
+      "reason_ru": "Фильтр «entry_engine» спасает от SL в 82% случаев — оставить."
     },
     {
-      "skip_bucket": "на бирже уже открыта позиция dexeusdt — ",
-      "n_total": 13,
+      "skip_bucket": "entry_quality",
+      "n_total": 27,
       "n_virtual_profit": 1,
-      "n_virtual_loss": 5,
-      "n_virtual_neutral": 7,
-      "virtual_tp_rate_pct": 16.7,
-      "recommendation": "keep_strict",
-      "reason_ru": "Фильтр «на бирже уже открыта позиция dexeusdt — » спасает от SL в 83% случаев — оставить."
-    },
-    {
-      "skip_bucket": "дневной лимит убытка $39.92 (лимит $15).",
-      "n_total": 26,
-      "n_virtual_profit": 1,
-      "n_virtual_loss": 9,
-      "n_virtual_neutral": 16,
-      "virtual_tp_rate_pct": 10.0,
-      "recommendation": "keep_strict",
-      "reason_ru": "Фильтр «дневной лимит убытка $39.92 (лимит $15).» спасает от SL в 90% случаев — оставить."
-    },
-    {
-      "skip_bucket": "лимит сделок на сегодня. сброс через 5ч ",
-      "n_total": 40,
-      "n_virtual_profit": 0,
-      "n_virtual_loss": 0,
-      "n_virtual_neutral": 40,
-      "virtual_tp_rate_pct": 0.0,
-      "recommendation": "review",
-      "reason_ru": "Смешанный эффект фильтра «лимит сделок на сегодня. сброс через 5ч » — нужно больше данных."
-    },
-    {
-      "skip_bucket": "дневной лимит убытка 8.5% (лимит 5%). но",
-      "n_total": 40,
-      "n_virtual_profit": 0,
-      "n_virtual_loss": 20,
-      "n_virtual_neutral": 20,
-      "virtual_tp_rate_pct": 0.0,
-      "recommendation": "keep_strict",
-      "reason_ru": "Фильтр «дневной лимит убытка 8.5% (лимит 5%). но» спасает от SL в 100% случаев — оставить."
-    },
-    {
-      "skip_bucket": "дневной лимит убытка 19.2% (лимит 5%). н",
-      "n_total": 25,
-      "n_virtual_profit": 0,
-      "n_virtual_loss": 10,
-      "n_virtual_neutral": 15,
-      "virtual_tp_rate_pct": 0.0,
-      "recommendation": "keep_strict",
-      "reason_ru": "Фильтр «дневной лимит убытка 19.2% (лимит 5%). н» спасает от SL в 100% случаев — оставить."
-    },
-    {
-      "skip_bucket": "на бирже уже открыта позиция soxlusdt — ",
-      "n_total": 24,
-      "n_virtual_profit": 0,
-      "n_virtual_loss": 6,
-      "n_virtual_neutral": 18,
-      "virtual_tp_rate_pct": 0.0,
-      "recommendation": "keep_strict",
-      "reason_ru": "Фильтр «на бирже уже открыта позиция soxlusdt — » спасает от SL в 100% случаев — оставить."
-    },
-    {
-      "skip_bucket": "дневной лимит убытка 10.4% (лимит 5%). н",
-      "n_total": 23,
-      "n_virtual_profit": 0,
-      "n_virtual_loss": 3,
-      "n_virtual_neutral": 20,
-      "virtual_tp_rate_pct": 0.0,
-      "recommendation": "keep_strict",
-      "reason_ru": "Фильтр «дневной лимит убытка 10.4% (лимит 5%). н» спасает от SL в 100% случаев — оставить."
-    },
-    {
-      "skip_bucket": "дневной лимит убытка 8.8% (лимит 5%). но",
-      "n_total": 22,
-      "n_virtual_profit": 0,
-      "n_virtual_loss": 5,
-      "n_virtual_neutral": 17,
-      "virtual_tp_rate_pct": 0.0,
-      "recommendation": "keep_strict",
-      "reason_ru": "Фильтр «дневной лимит убытка 8.8% (лимит 5%). но» спасает от SL в 100% случаев — оставить."
-    },
-    {
-      "skip_bucket": "на бирже уже открыта позиция hypeusdt — ",
-      "n_total": 22,
-      "n_virtual_profit": 0,
-      "n_virtual_loss": 4,
-      "n_virtual_neutral": 18,
-      "virtual_tp_rate_pct": 0.0,
-      "recommendation": "keep_strict",
-      "reason_ru": "Фильтр «на бирже уже открыта позиция hypeusdt — » спасает от SL в 100% случаев — оставить."
-    },
-    {
-      "skip_bucket": "дневной лимит убытка $26.21 (лимит $15).",
-      "n_total": 18,
-      "n_virtual_profit": 0,
-      "n_virtual_loss": 0,
-      "n_virtual_neutral": 18,
-      "virtual_tp_rate_pct": 0.0,
-      "recommendation": "review",
-      "reason_ru": "Смешанный эффект фильтра «дневной лимит убытка $26.21 (лимит $15).» — нужно больше данных."
-    },
-    {
-      "skip_bucket": "дневной лимит убытка 16.9% (лимит 5%). н",
-      "n_total": 18,
-      "n_virtual_profit": 0,
-      "n_virtual_loss": 3,
-      "n_virtual_neutral": 15,
-      "virtual_tp_rate_pct": 0.0,
-      "recommendation": "keep_strict",
-      "reason_ru": "Фильтр «дневной лимит убытка 16.9% (лимит 5%). н» спасает от SL в 100% случаев — оставить."
-    },
-    {
-      "skip_bucket": "дневной лимит убытка 10.0% (лимит 5%). н",
-      "n_total": 15,
-      "n_virtual_profit": 0,
-      "n_virtual_loss": 2,
-      "n_virtual_neutral": 13,
-      "virtual_tp_rate_pct": 0.0,
-      "recommendation": "keep_strict",
-      "reason_ru": "Фильтр «дневной лимит убытка 10.0% (лимит 5%). н» спасает от SL в 100% случаев — оставить."
-    },
-    {
-      "skip_bucket": "лимит сделок на сегодня. сброс через 15ч",
-      "n_total": 15,
-      "n_virtual_profit": 0,
       "n_virtual_loss": 7,
-      "n_virtual_neutral": 8,
-      "virtual_tp_rate_pct": 0.0,
+      "n_virtual_neutral": 19,
+      "virtual_tp_rate_pct": 12.5,
       "recommendation": "keep_strict",
-      "reason_ru": "Фильтр «лимит сделок на сегодня. сброс через 15ч» спасает от SL в 100% случаев — оставить."
+      "reason_ru": "Фильтр «entry_quality» спасает от SL в 88% случаев — оставить."
     },
     {
-      "skip_bucket": "на бирже уже открыта позиция labusdt — н",
-      "n_total": 10,
-      "n_virtual_profit": 0,
-      "n_virtual_loss": 1,
-      "n_virtual_neutral": 9,
-      "virtual_tp_rate_pct": 0.0,
-      "recommendation": "review",
-      "reason_ru": "Смешанный эффект фильтра «на бирже уже открыта позиция labusdt — н» — нужно больше данных."
-    },
-    {
-      "skip_bucket": "дневной лимит убытка 14.9% (лимит 5%). н",
-      "n_total": 9,
-      "n_virtual_profit": 0,
-      "n_virtual_loss": 3,
-      "n_virtual_neutral": 6,
-      "virtual_tp_rate_pct": 0.0,
+      "skip_bucket": "runtime",
+      "n_total": 53,
+      "n_virtual_profit": 1,
+      "n_virtual_loss": 8,
+      "n_virtual_neutral": 44,
+      "virtual_tp_rate_pct": 11.1,
       "recommendation": "keep_strict",
-      "reason_ru": "Фильтр «дневной лимит убытка 14.9% (лимит 5%). н» спасает от SL в 100% случаев — оставить."
+      "reason_ru": "Фильтр «runtime» спасает от SL в 89% случаев — оставить."
     },
     {
-      "skip_bucket": "дневной лимит убытка 14.1% (лимит 5%). н",
-      "n_total": 9,
-      "n_virtual_profit": 0,
-      "n_virtual_loss": 0,
-      "n_virtual_neutral": 9,
-      "virtual_tp_rate_pct": 0.0,
-      "recommendation": "review",
-      "reason_ru": "Смешанный эффект фильтра «дневной лимит убытка 14.1% (лимит 5%). н» — нужно больше данных."
-    },
-    {
-      "skip_bucket": "дневной лимит убытка 17.6% (лимит 5%). н",
-      "n_total": 9,
-      "n_virtual_profit": 0,
-      "n_virtual_loss": 1,
-      "n_virtual_neutral": 8,
-      "virtual_tp_rate_pct": 0.0,
-      "recommendation": "review",
-      "reason_ru": "Смешанный эффект фильтра «дневной лимит убытка 17.6% (лимит 5%). н» — нужно больше данных."
-    },
-    {
-      "skip_bucket": "дневной лимит убытка $12.78 (лимит $10).",
-      "n_total": 9,
-      "n_virtual_profit": 0,
-      "n_virtual_loss": 0,
-      "n_virtual_neutral": 9,
-      "virtual_tp_rate_pct": 0.0,
-      "recommendation": "review",
-      "reason_ru": "Смешанный эффект фильтра «дневной лимит убытка $12.78 (лимит $10).» — нужно больше данных."
-    },
-    {
-      "skip_bucket": "дневной лимит убытка 22.8% (лимит 5%). н",
+      "skip_bucket": "[symbol_loss] wlfiusdt",
       "n_total": 8,
       "n_virtual_profit": 0,
-      "n_virtual_loss": 3,
-      "n_virtual_neutral": 5,
-      "virtual_tp_rate_pct": 0.0,
-      "recommendation": "keep_strict",
-      "reason_ru": "Фильтр «дневной лимит убытка 22.8% (лимит 5%). н» спасает от SL в 100% случаев — оставить."
-    },
-    {
-      "skip_bucket": "дневной лимит убытка $12.95 (лимит $10).",
-      "n_total": 7,
-      "n_virtual_profit": 0,
       "n_virtual_loss": 1,
-      "n_virtual_neutral": 6,
+      "n_virtual_neutral": 7,
       "virtual_tp_rate_pct": 0.0,
       "recommendation": "review",
-      "reason_ru": "Смешанный эффект фильтра «дневной лимит убытка $12.95 (лимит $10).» — нужно больше данных."
+      "reason_ru": "Смешанный эффект фильтра «[symbol_loss] wlfiusdt» — нужно больше данных."
     },
     {
-      "skip_bucket": "order does not meet minimum order value ",
-      "n_total": 5,
-      "n_virtual_profit": 0,
-      "n_virtual_loss": 3,
-      "n_virtual_neutral": 2,
-      "virtual_tp_rate_pct": 0.0,
-      "recommendation": "keep_strict",
-      "reason_ru": "Фильтр «order does not meet minimum order value » спасает от SL в 100% случаев — оставить."
-    },
-    {
-      "skip_bucket": "дневной лимит убытка $11.91 (лимит $10).",
-      "n_total": 4,
-      "n_virtual_profit": 0,
-      "n_virtual_loss": 0,
-      "n_virtual_neutral": 4,
-      "virtual_tp_rate_pct": 0.0,
-      "recommendation": "review",
-      "reason_ru": "Смешанный эффект фильтра «дневной лимит убытка $11.91 (лимит $10).» — нужно больше данных."
-    },
-    {
-      "skip_bucket": "на бирже уже открыта позиция actusdt — н",
+      "skip_bucket": "qty 0.0 ниже минимума 0.01",
       "n_total": 4,
       "n_virtual_profit": 0,
       "n_virtual_loss": 1,
       "n_virtual_neutral": 3,
       "virtual_tp_rate_pct": 0.0,
       "recommendation": "review",
-      "reason_ru": "Смешанный эффект фильтра «на бирже уже открыта позиция actusdt — н» — нужно больше данных."
-    },
-    {
-      "skip_bucket": "на бирже уже открыта позиция mantausdt —",
-      "n_total": 4,
-      "n_virtual_profit": 0,
-      "n_virtual_loss": 1,
-      "n_virtual_neutral": 3,
-      "virtual_tp_rate_pct": 0.0,
-      "recommendation": "review",
-      "reason_ru": "Смешанный эффект фильтра «на бирже уже открыта позиция mantausdt —» — нужно больше данных."
+      "reason_ru": "Смешанный эффект фильтра «qty 0.0 ниже минимума 0.01» — нужно больше данных."
     }
   ],
   "suggested_rule_weights": {},
-  "generated_at": "2026-07-02T06:38:00.593147+00:00"
+  "generated_at": "2026-12-04T10:18:23.579049+00:00"
 }
